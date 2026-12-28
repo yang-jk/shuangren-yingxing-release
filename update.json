@@ -1,11 +1,21 @@
 {
   "versionCode": 1,
   "versionName": "0.1.0",
-  "changelog": "首个骨架版本：COUI-Kit 界面壳、首页/房间/设置/关于页面、应用内自更新（检查更新与多源下载）",
-  "apkUrl": "",
-  "apkUrls": [],
+  "changelog": "首个骨架版本\n\n- 应用定名「双人硬行」，包名 com.shuangren.yingxing\n- COUI-Kit 界面壳：首页游戏列表、房间占位页、设置、关于\n- 应用内自更新：检查更新、多源并发下载、断点续传、SHA-256 校验、系统安装器安装\n- Rust workspace 骨架：game-core / 五子棋规则 / netroom 房间码 / ffi 占位",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.1.0.apk",
+  "apkUrls": [
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.1.0.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.1.0.apk",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.1.0.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.1.0.apk",
+    "https://fastly.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.1.0.apk",
+    "https://gcore.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.1.0.apk",
+    "https://testingcf.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.1.0.apk",
+    "https://jsdelivr.b-cdn.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.1.0.apk",
+    "https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.1.0.apk"
+  ],
   "pageUrl": "https://github.com/yang-jk/shuangren-yingxing-release",
-  "sha256": "",
-  "size": 0,
+  "sha256": "07c444e5db12e5f62cc90b0c9a75281234f32b4423bb854640e4bf0042f5f217",
+  "size": 2457041,
   "force": false
 }
