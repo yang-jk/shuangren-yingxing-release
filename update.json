@@ -1,0 +1,11 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "changelog": "首个骨架版本：COUI-Kit 界面壳、首页/房间/设置/关于页面、应用内自更新（检查更新与多源下载）",
+  "apkUrl": "",
+  "apkUrls": [],
+  "pageUrl": "https://github.com/yang-jk/shuangren-yingxing-release",
+  "sha256": "",
+  "size": 0,
+  "force": false
+}
