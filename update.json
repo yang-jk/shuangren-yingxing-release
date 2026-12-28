@@ -1,21 +1,21 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2.0",
+  "versionCode": 3,
+  "versionName": "0.3.0",
   "changelog": "双人硬行 0.2.0\n\n- 底栏改为「游戏 / 设置」两页整页切换，右下角悬浮按钮一键加入房间\n- 游戏页内设置房间规则（先手、自动重开）与每个游戏自己的规则\n- 三款游戏可玩：五子棋、UNO、飞行棋\n- 6 位房号联机：局域网发现、分享邀请文字、房主可在房间内直接换游戏（房号不变）",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.2.0.apk",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.3.0.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.2.0.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.2.0.apk",
-    "https://gh-proxy.org/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.2.0.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.2.0.apk",
-    "https://fastly.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.2.0.apk",
-    "https://gcore.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.2.0.apk",
-    "https://testingcf.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.2.0.apk",
-    "https://jsdelivr.b-cdn.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.2.0.apk",
-    "https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.2.0.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.3.0.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.3.0.apk",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.3.0.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.3.0.apk",
+    "https://fastly.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.3.0.apk",
+    "https://gcore.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.3.0.apk",
+    "https://testingcf.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.3.0.apk",
+    "https://jsdelivr.b-cdn.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.3.0.apk",
+    "https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.3.0.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/shuangren-yingxing-release",
-  "sha256": "413650f5422c0b5b022dc8555d16f5e97d0db077329c6a43927f22127ccbdaf9",
-  "size": 3001205,
+  "sha256": "4aa32b03c6acea5afb2cfac608f3b29e2f0e2a91954e49049a41632642b84003",
+  "size": 3006769,
   "force": false
 }
