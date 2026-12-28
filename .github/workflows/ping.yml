@@ -1,0 +1,8 @@
+name: Ping
+on: push
+permissions: {}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo pong
