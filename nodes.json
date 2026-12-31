@@ -1,14 +1,35 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2027-01-01",
-  "note": "双人硬行联机中继节点清单。App 开房前经 jsDelivr 多镜像拉取本文件，拉取失败自动回退内置池（EasyTierTunnel.BUILTIN_FALLBACK_RELAYS），不影响联机。relays 内节点按优先级排列；retired 内为已淘汰节点（握手失败/不可中转/被污染），勿加回。",
+  "note": "双人硬行联机中继节点清单（v2：2027-01-01 全网扫描 + 双实例实测产物）。App 开房前经 jsDelivr 多镜像拉取本文件，拉取失败自动回退内置池，不影响联机。relays 按优先级排列，全部经过双实例真实中继测试（easytier-cli peer 出现 relay(N) 行）；retired 为已淘汰名单，勿加回。公共节点随时可能失效，新增前请双实例实测。",
   "relays": [
-    "tcp://183.230.36.171:11010"
+    "tcp://183.230.36.171:11010",
+    "tcp://ros.scpsl.com.cn:11010",
+    "tcp://161.33.207.13:51010",
+    "ws://rpc.landmine.top/",
+    "tcp://225284.xyz:11010",
+    "tcp://dreamlife.indevs.in:11010"
   ],
   "retired": [
     "tcp://public.easytier.cn:11010",
+    "tcp://public.easytier.top:11010",
     "ws://39.108.52.138:11011",
+    "tcp://8.148.29.206:11010",
     "tcp://easytier.weiai.org.cn:11010",
-    "tcp://et.basd1.de:11010"
+    "tcp://et.basd1.de:11010",
+    "tcp://web.sitmc.club:11010",
+    "udp://us01.225284.xyz:11010",
+    "tcp://har.yqst.top:11010",
+    "tcp://sh.vomiku.com:7910",
+    "ws://sh.vomiku.com:7911",
+    "tcp://et-hk.clickor.click:11010",
+    "ws://et-hk.clickor.click:11011",
+    "wss://et-hk.clickor.click:11012",
+    "wss://et.chinokou.cn",
+    "tcp://uptime.easytier.cn:11010",
+    "tcp://uptime.bj.629957.xyz:11010",
+    "tcp://turn.js.629957.xyz:11010",
+    "tcp://turn.hb.629957.xyz:11010",
+    "tcp://et.sumnight.top:11010"
   ]
 }
