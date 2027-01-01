@@ -1,55 +1,55 @@
 {
-  "versionCode": 21,
-  "versionName": "0.4.17",
-  "changelog": "双人硬行 0.4.17\n\n安装包\n- 手机包（arm64-v8a）：适配 Android 14+ 真机，只含手机架构原生库。\n- 模拟器包（x86_64）：单独放宽到 Android 12 (API 32)，可直接装进 x86_64 模拟器。\n- 两个 APK 独立构建、互不夹带；GitHub Actions 自动发版会同时产出两份并写入 update.json 的 apks 映射。\n\n界面与图标\n- 同步本地完整连接界面：COUI-Kit 玻璃材质 LoadingDialog 取代旧连接骨架页，加入失败/房间结束改为首页上方玻璃弹窗。\n- 全新「双色王冠」启动图标（Adaptive Icon 三层：深蓝渐变背景、橙/青王冠前景、单色层），并做了小尺寸清晰度优化。\n- 关于页改为 MiuiX 风格：顶部居中应用标识 + 简洁分组信息，应用图标底板与桌面一致。\n- 房间连接改用 COUI-Kit 玻璃材质加载弹窗，并补充加入失败/房间结束弹窗，不再跳到单独错误页。\n\n游戏与联机\n- 完整 9 款双人联机游戏与统一结算流程；COUI-Kit 17.0.3 全量组件适配。\n- 掉线保留权威对局、自动换路重连、重开 App「继续上局」、房间前台保活等既有能力保持不变。",
+  "versionCode": 22,
+  "versionName": "0.4.18",
+  "changelog": "# 双人硬行 0.4.18\n\n## 界面修复\n- 修复飞行棋 / SP 飞行棋开局尚未掷骰时底部骰子位显示成一块空白的问题：改为问号骰面占位，明确提示等待掷骰。\n- 对手回合的等待提示细化为「等待对方掷骰」。\n- 保留掷骰后的真实点数展示与翻滚动画不变。\n- 胡闹运动会选秀技能说明的滚动区域增加上下透明渐隐遮罩：正文滚到固定标题下方或底部边缘时平滑淡出，不再被生硬截断；顶部头像、名字与「收起」保持固定不动。\n- 胡闹运动会竞速页固定顶部信息槽、棋盘宽高与位置，底部行动区在固定区域内贴底滚动：骰子、提示或行动选项显隐变化时棋盘不再上下跳动或放大缩小。\n- 胡闹运动会一场结束（包括有英雄直接结束本场/整局）时，先在上一份棋盘视图上把最后一次移动动画完整播完，再切到下一场暗选或结算页。\n- 胡闹运动会去掉竞速信息条里的「上场冠军」文案，统一为「查看比赛成绩」入口。\n- 胡闹运动会多段移动提示改为逐行展示（如先前进到第 11 格、踩到 +1 格后再到第 12 格），不再用顿号拼成一句引起误会。\n- 胡闹运动会棋盘底板改为 COUI 玻璃悬浮面板（赛道主题绿染色），与其余操作面板风格统一。\n- 选秀 / 暗选界面角色图改为透明底立绘，不再套彩色圆角底框。\n- 修复 21 点（以及炸金花）暗牌闪退：背牌资源常量被折叠成 0 导致 `Resources$NotFoundException`，改为运行时读取资源并增加无效资源保护。\n\n## 安装包\n- 手机包（arm64-v8a）：适配 Android 14+ 真机，只含手机架构原生库。\n- 模拟器包（x86_64）：适配 Android 12 (API 32) 及以上 x86_64 模拟器。\n- 应用内更新严格按设备 ABI 只检查对应架构的包。",
   "pageUrl": "https://github.com/yang-jk/shuangren-yingxing-release",
   "force": false,
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-    "https://gh-proxy.org/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-    "https://fastly.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-    "https://gcore.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-    "https://testingcf.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-    "https://jsdelivr.b-cdn.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-    "https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-arm64-v8a.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+    "https://fastly.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+    "https://gcore.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+    "https://testingcf.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+    "https://jsdelivr.b-cdn.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+    "https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-arm64-v8a.apk"
   ],
-  "sha256": "2c10a7ce896aee146c4af07e1d1264f28b4ef6a52af2bd50670e60a4d4896cca",
-  "size": 16935992,
+  "sha256": "d4f57deafc08dd8776dda83af6ef92f0043f61936ac14636870cfb9e9fd12e58",
+  "size": 16939276,
   "apks": {
     "arm64-v8a": {
-      "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
+      "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
       "apkUrls": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-        "https://ghproxy.net/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-        "https://gh-proxy.org/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-        "https://cdn.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-        "https://fastly.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-        "https://gcore.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-        "https://testingcf.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-        "https://jsdelivr.b-cdn.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-arm64-v8a.apk",
-        "https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-arm64-v8a.apk"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+        "https://ghproxy.net/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+        "https://gh-proxy.org/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+        "https://cdn.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+        "https://fastly.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+        "https://gcore.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+        "https://testingcf.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+        "https://jsdelivr.b-cdn.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-arm64-v8a.apk",
+        "https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-arm64-v8a.apk"
       ],
-      "sha256": "2c10a7ce896aee146c4af07e1d1264f28b4ef6a52af2bd50670e60a4d4896cca",
-      "size": 16935992
+      "sha256": "d4f57deafc08dd8776dda83af6ef92f0043f61936ac14636870cfb9e9fd12e58",
+      "size": 16939276
     },
     "x86_64": {
-      "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-x86_64.apk",
+      "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-x86_64.apk",
       "apkUrls": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-x86_64.apk",
-        "https://ghproxy.net/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-x86_64.apk",
-        "https://gh-proxy.org/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-x86_64.apk",
-        "https://cdn.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-x86_64.apk",
-        "https://fastly.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-x86_64.apk",
-        "https://gcore.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-x86_64.apk",
-        "https://testingcf.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-x86_64.apk",
-        "https://jsdelivr.b-cdn.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.17-x86_64.apk",
-        "https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.17-x86_64.apk"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-x86_64.apk",
+        "https://ghproxy.net/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-x86_64.apk",
+        "https://gh-proxy.org/https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-x86_64.apk",
+        "https://cdn.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-x86_64.apk",
+        "https://fastly.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-x86_64.apk",
+        "https://gcore.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-x86_64.apk",
+        "https://testingcf.jsdelivr.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-x86_64.apk",
+        "https://jsdelivr.b-cdn.net/gh/yang-jk/shuangren-yingxing-release@main/ShuangrenYingxing-0.4.18-x86_64.apk",
+        "https://raw.githubusercontent.com/yang-jk/shuangren-yingxing-release/main/ShuangrenYingxing-0.4.18-x86_64.apk"
       ],
-      "sha256": "31cc95e11a0eafe3a3abacdb5bb808056654b14e466f3994d68820f0806a202a",
-      "size": 18733852
+      "sha256": "9f1285ed4a245578b30b8d3a8870c171ff17e922ae11f3679c28173cff000134",
+      "size": 18734692
     }
   }
 }
